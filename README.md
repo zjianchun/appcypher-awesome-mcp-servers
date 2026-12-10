@@ -377,6 +377,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://www.svgrepo.com/show/495208/data.svg" height="14"/> [ZenML](https://github.com/zenml-io/mcp-zenml)<sup><sup>⭐</sup></sup> - Chat with your MLOps and LLMOps pipelines using the [ZenML](https://www.zenml.io) MCP server
 
 <br />
+- [ZeroClip](https://github.com/zjianchun/zeroclip-mcp) - Watermark-free AI video clipping MCP server (hosted Streamable HTTP at https://zeroclip.app/api/mcp and stdio proxy) to turn long-form videos into 9:16 vertical Shorts with word-synced captions, face reframing, and 0-credit re-renders.
 
 ## 💻 <a name="development-tools"></a>Development Tools
 
